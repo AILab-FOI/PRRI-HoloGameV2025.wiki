@@ -64,5 +64,6 @@
 # 7. Zvuk i glazba
 # 8. Tehnički opis
 # 9. Plan razvoja
+[Projektni plan za izradu igre P1](https://github.com/AILab-FOI/PRRI-HoloGameV2025/blob/main/Documentation/Projektni%20plan%20za%20izradu%20igre%20P1.pdf)
 # 10. Marketing i monetizacija
 # 11. Dodaci
