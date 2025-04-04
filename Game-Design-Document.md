@@ -14,8 +14,8 @@
 
 # 3. Sažetak
 * Koncept igre: Theos Vex je cyberpunk Metroidvania igra dizajnirana za volumetrijski monitor koji stvara dojam holograma.
-* Jedinstvenost: Što vašu igru čini istaknutom?
-* Ciljna publika: Za koga je ova igra?
+* Jedinstvenost: Theos Vex je poseban zato što se ne igra na običnom ekranu – napravljen je za volumetrijski monitor, što znači da izgleda kao da je hologram ispred tebe. To je nešto što se rijetko viđa i odmah privlači pažnju. Osim toga, kombinira retro stil iz 80-ih s modernim gameplayem – imaš borbu, skakanje, hakiranje, nove moći koje otključavaš i koristiš da dođeš do skrivenih dijelova igre. Sve je smješteno u cyberpunk svijetu punom neonskih svjetala, robota i tajni korporacije koja skriva mračne eksperimente. Igra je napravljena za one koji vole istraživati, razmišljati, boriti se i otkrivati priču. 
+* Ciljna publika: Najviše će se svidjeti igračima između 16 i 35 godina koji vole izazovne igre s dobrom pričom, ali i onima koji žele isprobati nešto novo i drugačije od klasičnih platformera.
 
 # 4. Igranje
 #### **Osnovne mehanike igre**
