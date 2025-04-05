@@ -63,6 +63,7 @@
 # 6. Vizuali
 # 7. Zvuk i glazba
 # 8. Tehnički opis
+Stroj igre koji koristimo za razvoj je TIC-80, retro fantasy konzola koja omogućava kreiranje igre u stilu starih 8-bitnih/16-bitnih naslova. Ovaj stroj igre nudi integrirano razvojno okruženje s editorima za grafiku, kod, mapu, SFX i glazbu. Igra će biti dostupna na Raspberry Pi uređaju s podrškom za TIC-80
 # 9. Plan razvoja
 [Projektni plan za izradu igre P1](https://github.com/AILab-FOI/PRRI-HoloGameV2025/blob/main/Documentation/Projektni%20plan%20za%20izradu%20igre%20P1.pdf)
 # 10. Marketing i monetizacija
