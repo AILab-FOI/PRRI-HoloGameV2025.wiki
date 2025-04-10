@@ -19,10 +19,10 @@
 
 # 4. Igranje
 #### **Osnovne mehanike igre**
-- **Kretanje**: Dash, skakanje, grappling hook za penjanje i prelazak prepreka.
+- **Kretanje**: Dash, skakanje i prelazak prepreka.
 - **Borba**: Energetska puška, pištolj za udaljene neprijatelje.
 - **Hakiranje**: Preuzimanje kontrole nad kiborzima.
-- **Progresija sposobnosti**: Otključavanje novih moći (EMP napad, grappling hook) za pristup skrivenim područjima.
+- **Progresija sposobnosti**: Otključavanje novih moći za pristup skrivenim područjima.
 
 #### **Progresija igre**
 - **Priča**: Igrač napreduje kroz grad, industrijsku zonu, laboratorij i glavni toranj. Svaka zona otkriva nove dijelove priče i izazove.
