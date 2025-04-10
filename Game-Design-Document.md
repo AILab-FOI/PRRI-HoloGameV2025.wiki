@@ -81,7 +81,7 @@ Glazba je skladana u skladu s temom igre – **cyberpunk metroidvania** – kori
 - **Ambijent / padovi (channel 2)** – `triangle` i `saw` wave, uz promjene dinamike i tonova
 - **Ritam (channel 3)** – perkusivni elementi (kick i snare) složeni unutar jednog SFX-a
 
-Unatoč tehničkim ograničenjima TIC-80 sustava (maksimalno 4 audio kanala), glazba koristi slojevito programiranje i optimizaciju SFX slotova za postizanje rezultata koji odgovara estetici igre. Napravljeno je nekoliko različitih traka koje svaka odgovaraju svojem razini te naravno jedna traka za final bossa. To je bitno kako bi se mogao dočarati određen ugođaj i emocija za svaku razinu.
+Unatoč tehničkim ograničenjima TIC-80 sustava (maksimalno 4 audio kanala), glazba koristi slojevito programiranje i optimizaciju SFX slotova za postizanje rezultata koji odgovara estetici igre. Napravljeno je nekoliko različitih traka koje svaka odgovaraju svojem razini te naravno jedna traka za final bossa. To je bitno kako bi se mogaao dočarati određen ugođaj i emocija za svaku razinu.
 
 # 8. Tehnički opis
 Stroj igre koji koristimo za razvoj je TIC-80, retro fantasy konzola koja omogućava kreiranje igre u stilu starih 8-bitnih/16-bitnih naslova. Ovaj stroj igre nudi integrirano razvojno okruženje s editorima za grafiku, kod, mapu, SFX i glazbu. Igra će biti dostupna na itch.io platformi, a programiranje se vrši u jeziku Python.
