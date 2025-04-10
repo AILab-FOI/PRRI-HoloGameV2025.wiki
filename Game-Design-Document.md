@@ -62,6 +62,27 @@
 
 # 6. Vizuali
 # 7. Zvuk i glazba
+### **Zvučni efekti**
+Zvučni efekti (SFX) u igri izrađeni su unutar TIC-80 SFX editora, koristeći različite valne oblike poput `square`, `triangle`, `saw` i posebno `noise` za perkusivne zvukove. Dizajn efekata temelji se na stiliziranim zvukovima karakterističnim za retro-futurističke igre – poput skoka, udara, otvaranja vrata i neprijateljskih interakcija.
+
+#### **Korišteni efekti:**
+- **Pitch slide** – koristi se za stvaranje efekata udarca i "snare" bubnja
+- **Note cut (staccato)** – za kratke i precizne zvukove poput "kick" bubnja
+- **Vibrato** – blagi oscilirajući ton za dodatnu atmosferu u melodiji
+- **Promjene glasnoće** – dinamičko modeliranje zvuka, posebno u padovima i melodijama
+
+Svi efekti su pažljivo sinkronizirani unutar četiri kanala koje TIC-80 nudi, kako bi se osigurao čist i čitljiv audio izlaz bez gubitka detalja.
+
+### **Glazba**
+Glazba je skladana u skladu s temom igre – **cyberpunk metroidvania** – koristeći sintetičke i atmosferske elemente za stvaranje imerzivnog zvučnog identiteta. Svaka razina koristi vlastiti glazbeni pattern kreiran unutar TIC-80 music editora, kombinirajući različite slojeve:
+
+- **Bas linija (channel 0)** – duboki `square` wave s osnovnim ritmom
+- **Melodija (channel 1)** – korištenje arpeggia, vibrata i visokih nota za futuristički ton
+- **Ambijent / padovi (channel 2)** – `triangle` i `saw` wave, uz promjene dinamike i tonova
+- **Ritam (channel 3)** – perkusivni elementi (kick i snare) složeni unutar jednog SFX-a
+
+Unatoč tehničkim ograničenjima TIC-80 sustava (maksimalno 4 audio kanala), glazba koristi slojevito programiranje i optimizaciju SFX slotova za postizanje dojmljivog rezultata koji odgovara estetici igre.
+
 # 8. Tehnički opis
 Stroj igre koji koristimo za razvoj je TIC-80, retro fantasy konzola koja omogućava kreiranje igre u stilu starih 8-bitnih/16-bitnih naslova. Ovaj stroj igre nudi integrirano razvojno okruženje s editorima za grafiku, kod, mapu, SFX i glazbu. Igra će biti dostupna na itch.io platformi, a programiranje se vrši u jeziku Python.
 # 9. Plan razvoja
