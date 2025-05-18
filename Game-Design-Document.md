@@ -1,6 +1,6 @@
 # 1. O projektu
 
-* Naslov igre: **Theos Vex**
+* Naslov igre: **CyberTrace**
 * Trajanje izrade projekta: 10.03.2025. – 23.05.2025.
 * Članovi tima: 
      - Matej Bunić
@@ -13,8 +13,8 @@
 # 2. Sadržaj
 
 # 3. Sažetak
-* Koncept igre: Theos Vex je cyberpunk Metroidvania igra dizajnirana za volumetrijski monitor koji stvara dojam holograma.
-* Jedinstvenost: Theos Vex je poseban zato što se ne igra na običnom ekranu – napravljen je za volumetrijski monitor, što znači da izgleda kao da je hologram ispred tebe. To je nešto što se rijetko viđa i odmah privlači pažnju. Osim toga, kombinira retro stil iz 80-ih s modernim gameplayem – imaš borbu, skakanje, hakiranje, nove moći koje otključavaš i koristiš da dođeš do skrivenih dijelova igre. Sve je smješteno u cyberpunk svijetu punom neonskih svjetala, robota i tajni korporacije koja skriva mračne eksperimente. Igra je napravljena za one koji vole istraživati, razmišljati, boriti se i otkrivati priču. 
+* Koncept igre: CyberTrace je cyberpunk Metroidvania igra dizajnirana za volumetrijski monitor koji stvara dojam holograma.
+* Jedinstvenost: CyberTrace je poseban zato što se ne igra na običnom ekranu – napravljen je za volumetrijski monitor, što znači da izgleda kao da je hologram ispred tebe. To je nešto što se rijetko viđa i odmah privlači pažnju. Osim toga, kombinira retro stil iz 80-ih s modernim gameplayem – imaš borbu, skakanje, hakiranje, nove moći koje otključavaš i koristiš da dođeš do skrivenih dijelova igre. Sve je smješteno u cyberpunk svijetu punom neonskih svjetala, robota i tajni korporacije koja skriva mračne eksperimente. Igra je napravljena za one koji vole istraživati, razmišljati, boriti se i otkrivati priču. 
 * Ciljna publika: Najviše će se svidjeti igračima između 16 i 35 godina koji vole izazovne igre s dobrom pričom, ali i onima koji žele isprobati nešto novo i drugačije od klasičnih platformera.
 
 # 4. Igranje
