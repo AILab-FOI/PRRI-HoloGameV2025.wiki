@@ -56,8 +56,8 @@
 
 #### **Likovi**
 1. **Kael**: Glavni lik, haker s misijom spašavanja sestre.
-2. **Sestra (Lia)**: Oteta od strane NeonCorpa zbog svjedočenja njihovim eksperimentima.
-3. **Glavni neprijatelj NeonCorpa**: Glavni negativac koji vodi ilegalne eksperimente na ljudima.
+2. **Sestra Lia**: Oteta od strane NeonCorpa zbog svjedočenja njihovim eksperimentima.
+3. **Glavni neprijatelj NeonCorp**: Glavni i najteži neprijatelj koji vodi ilegalne eksperimente na ljudima.
 4. **Mini-bossovi**: **Eksperimentalni kiborzi** koji su zapravo neuspjeli eksperimenti s raznim mutacijama.
 
 # 6. Vizuali
@@ -79,10 +79,18 @@ Stil igre je retro u cyberpunk svijetu. Dominiraju tamne nijanse plave, ljubiča
 ![image](https://github.com/user-attachments/assets/f501fcf7-7a2a-4cb1-affa-c059b4980415)
 ![image](https://github.com/user-attachments/assets/38958099-4bbd-43e6-afc9-8225f542ab9d)
 <br><br>
-**Glavni neprijatelj NeonCorpa** - veliko crno čudovište koje uz rogove ima crvene oči i crvena usta
+**Glavni neprijatelj NeonCorp** - veliko crno čudovište koje uz rogove ima crvene oči i crvena usta
 <br><br>
 ![image](https://github.com/user-attachments/assets/68a048d8-9393-44d9-a4b6-9821c78673d2)
-
+<br><br>
+## 6.3. Dizajni okružja
+**Cybergrad** - mračni grad osvijetljen svjetlima hotela i trgovina tjera igrača da traži karticu s kojom prolazi kroz crvena vrata i ulazi na drugu razinu 
+<br>
+**Industrijska zona** - do ove razine vode crvena vrata. Industrijsku zonu čine sivi motivi poput kocaka i blokova koji služe igraču kao podloga za skakanje na platforme koje mogu biti i padajuće ili da preskoči bodljikavi pod kako u potpunosti ne bi izgubio život. Kako bi prešao na idući razinu, igrač u Industrijskoj zoni treba pronaći zelenu karticu kojom otključava zelena vrata koja ga vode dalje.
+<br>
+**Eksperimentalni laboratorij** - prilikom prolaska igrača kroz zelena vrata, dolazi do zadnjeg dijela Industrijske zone gdje prolazi kroz vrata koja ga vode u vanjski svijet te iz njega ulazi u Eksperimentalni laboratorij gdje ga čeka zelena kiselina koja mu (u slučaju dodira) oduzima život. Ondje ga čekaju u laboratorijski tehničari koji su umetnuti samo izgleda radi i nemaju funkciju ubijanja igrača ili ikakvu drugu funkciju. Na kraju levela igrač kroz vrata pada u zadnji dio eksperimentalnog larboratorija gdje pronalazi karticu koja mu otključava sljedeću i finalnu razinu.
+<br>
+**Tamna jezgra** - zadnja razina u kojoj igrača čeka veliki crni neprijatelj kojeg je potrebno uništiti. Razina se sastoji od sivih blokova i raznih motiva koji su već viđeni na prethodnim razinama, ali i od poda koji je lava koja uništava igrača. Potrebno je skakati po platformama kako ne bi došlo do doticaja s lavom.
 
 
 # 7. Zvuk i glazba
