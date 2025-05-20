@@ -73,6 +73,12 @@ Stil igre je retro u cyberpunk svijetu. Dominiraju tamne nijanse plave, ljubiča
 ![image](https://github.com/user-attachments/assets/4dc4e326-e1f2-49b4-b85f-15f966c74249)
 <br><br> **Sestra Lia** - plave oči, smeđa kosa, plava haljina. <br><br>
 ![image](https://github.com/user-attachments/assets/e3800c42-454d-4cf3-bca9-a85d29f32b71)
+<br><br>**Mini-bossovi** - robotizirani ili mutirani neprijatelji s istim karakteristikama
+<br><br>
+![image](https://github.com/user-attachments/assets/e1814ca1-bda4-403d-87e1-68f93fad37fd)
+![image](https://github.com/user-attachments/assets/f501fcf7-7a2a-4cb1-affa-c059b4980415)
+![image](https://github.com/user-attachments/assets/38958099-4bbd-43e6-afc9-8225f542ab9d)
+
 
 
 # 7. Zvuk i glazba
