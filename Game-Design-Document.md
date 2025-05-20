@@ -127,7 +127,6 @@ Ova igra inspirirana je raznim klasičnim i modernim izvorima iz područja cyber
 ## **Izvori i licence**
 Tijekom razvoja naše 2D platformerske igre smještene u cyberpunk svijet, sav vizualni i zvučni sadržaj uključujući spriteove, pozadine, glazbu i zvučne efekte ručno je izrađen od strane našeg razvojnog tima koristeći TIC-80 fantasy konzolu. Ovaj pristup osigurao je potpuno autorsko vlasništvo nad svim elementima igre, omogućivši nam dosljednu atmosferu. Time smo ujedno izbjegli moguće pravne komplikacije vezane uz korištenje zaštićenih materijala trećih strana.
 ## **Rječnik**
-9.3. Rječnik
 **Cyberpunk** - Podžanr znanstvene fantastike koji prikazuje visoko tehnološki napredna, ali društveno degradirana društva. Karakteriziran je temama poput korporativne dominacije, nadzora, transhumanizma, umjetne inteligencije i kibernetičkih implantata. Vizualno često uključuje kišne ulice, neonske reklame i urbanu distopiju.
 
 **TIC-80** - “Fantasy konzola” – kompaktno razvojno okruženje koje simulira mogućnosti retro igraćih sustava. Uključuje sve potrebne alate za izradu 2D igara: uređivač koda, piksel-arta, zvuka i mapa, sve unutar jednog sučelja. Idealna je za indie projekte s retro estetikom.
