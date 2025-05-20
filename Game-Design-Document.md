@@ -121,3 +121,4 @@ Stroj igre koji koristimo za razvoj je TIC-80, retro fantasy konzola koja omogu�
 [Projektni plan za izradu igre P1](https://github.com/AILab-FOI/PRRI-HoloGameV2025/blob/main/Documentation/Projektni%20plan%20za%20izradu%20igre%20P1.pdf)
 # 10. Marketing i monetizacija
 # 11. Dodaci
+Ova igra inspirirana je raznim klasičnim i modernim izvorima iz područja cyberpunka i retro igara. Neki od glavnih uzora su več spomenuti Blade Runner film iz kojeg je nastala ideja za atmosferu, dizajn svijeta i osjećaj distopije, ali i TIC-80 showcase igre koje su nas inspirirale za palete boja i dizajn. 
