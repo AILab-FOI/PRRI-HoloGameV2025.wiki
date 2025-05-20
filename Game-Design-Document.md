@@ -57,7 +57,7 @@
 #### **Likovi**
 1. **Kael**: Glavni lik, haker s misijom spašavanja sestre.
 2. **Sestra (Lia)**: Oteta od strane NeonCorpa zbog svjedočenja njihovim eksperimentima.
-3. **Direktor NeonCorpa**: Glavni negativac koji vodi ilegalne eksperimente na ljudima.
+3. **Glavni neprijatelj NeonCorpa**: Glavni negativac koji vodi ilegalne eksperimente na ljudima.
 4. **Mini-bossovi**: **Eksperimentalni kiborzi** koji su zapravo neuspjeli eksperimenti s raznim mutacijama.
 
 # 6. Vizuali
@@ -78,6 +78,10 @@ Stil igre je retro u cyberpunk svijetu. Dominiraju tamne nijanse plave, ljubiča
 ![image](https://github.com/user-attachments/assets/e1814ca1-bda4-403d-87e1-68f93fad37fd)
 ![image](https://github.com/user-attachments/assets/f501fcf7-7a2a-4cb1-affa-c059b4980415)
 ![image](https://github.com/user-attachments/assets/38958099-4bbd-43e6-afc9-8225f542ab9d)
+<br><br>
+**Glavni neprijatelj NeonCorpa** - veliko crno čudovište koje uz rogove ima crvene oči i crvena usta
+<br><br>
+![image](https://github.com/user-attachments/assets/68a048d8-9393-44d9-a4b6-9821c78673d2)
 
 
 
