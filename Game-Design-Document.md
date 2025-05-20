@@ -65,11 +65,11 @@
 Stil igre je retro u cyberpunk svijetu. Dominiraju tamne nijanse plave, ljubičaste i sive s naglascima jarkih boja poput zelene, crvene i žute. Inspiracija dolazi iz klasika poput Blade Runnera, ali i starih arkadnih igara iz 80-ih. Svijet je pun kontrasta između sjene i svjetla te je sve stilizirano s ograničenom bojom paleta, ali s pametnim korištenjem svjetlosti za postizanje atmosfere.
 ## 6.2. Dizajn likova
 1. **Kael**: Glavni lik, plave oči, smeđa kosa, futurističko odijelo. <br>
-![image](https://github.com/user-attachments/assets/d7bce45a-6e24-44cd-bb15-ecbff401e5c3)
+![image](https://github.com/user-attachments/assets/c98fba8e-7ef0-4078-b576-a5210c7e912d)
 
 <br>Prilikom oduzimanja života igrača, lik Kaela izgleda ovako:
 <br>
-![image](https://github.com/user-attachments/assets/49748f1e-27be-4de2-81dc-6b7e92f21cb8)
+![image](https://github.com/user-attachments/assets/afb8e540-d30d-4fb0-9058-9b5db458ea40)
 <br>Kael također kroz razne razine skuplja različito oružje koje mu pomaže u savladavanju neprijatelja.<br>
 ![image](https://github.com/user-attachments/assets/4dc4e326-e1f2-49b4-b85f-15f966c74249)
 
