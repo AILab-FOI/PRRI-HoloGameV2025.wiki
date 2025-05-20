@@ -71,6 +71,9 @@ Stil igre je retro u cyberpunk svijetu. Dominiraju tamne nijanse plave, ljubiča
 ![image](https://github.com/user-attachments/assets/afb8e540-d30d-4fb0-9058-9b5db458ea40)
 <br><br>Kael također kroz razne razine skuplja različito oružje koje mu pomaže u savladavanju neprijatelja.<br><br>
 ![image](https://github.com/user-attachments/assets/4dc4e326-e1f2-49b4-b85f-15f966c74249)
+<br><br> **Sestra Lia** - plave oči, smeđa kosa, plava haljina. <br><br>
+![image](https://github.com/user-attachments/assets/e3800c42-454d-4cf3-bca9-a85d29f32b71)
+
 
 # 7. Zvuk i glazba
 ### **Zvučni efekti**
