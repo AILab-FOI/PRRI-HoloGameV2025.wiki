@@ -66,7 +66,9 @@ Stil igre je retro u cyberpunk svijetu. Dominiraju tamne nijanse plave, ljubiča
 ## 6.2. Dizajn likova
 1. **Kael**: Glavni lik, plave oči, smeđa kosa, futurističko odijelo. <br>
 ![image](https://github.com/user-attachments/assets/d7bce45a-6e24-44cd-bb15-ecbff401e5c3)
+<br>
 Prilikom oduzimanja života igrača, lik Kaela izgleda ovako:
+<br>
 ![image](https://github.com/user-attachments/assets/49748f1e-27be-4de2-81dc-6b7e92f21cb8)
 Kael također kroz razne razine skuplja različito oružje koje mu pomaže u savladavanju neprijatelja.
 ![image](https://github.com/user-attachments/assets/4dc4e326-e1f2-49b4-b85f-15f966c74249)
