@@ -28,7 +28,7 @@
 #### **Izazovi i nagrade**
 - **Izazovi**:
   - Borbe protiv mini-bossova i valova neprijatelja.
-  - Razne prepreke poput bodlji, lave i otrovne tekućine. 
+  - Razne prepreke poput bodlji, lave i kiseline. 
 - **Nagrade**:
   - Nova područja za istraživanje.
   - Priče o korporaciji NeonCorp i tajnama laboratorija.
