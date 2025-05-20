@@ -20,21 +20,16 @@
 # 4. Igranje
 #### **Osnovne mehanike igre**
 - **Kretanje**: Dash, skakanje i prelazak prepreka.
-- **Borba**: Energetska puška, pištolj za udaljene neprijatelje.
-- **Hakiranje**: Preuzimanje kontrole nad kiborzima.
-- **Progresija sposobnosti**: Otključavanje novih moći za pristup skrivenim područjima.
+- **Borba**: Energetska puška.
 
 #### **Progresija igre**
-- **Priča**: Igrač napreduje kroz grad, industrijsku zonu, laboratorij i glavni toranj. Svaka zona otkriva nove dijelove priče i izazove.
-- **Sposobnosti**: Napredak kroz igru omogućuje otključavanje novih sposobnosti koje otvaraju nove puteve i povećavaju snagu lika.
+- **Priča**:  Igrač istražuje četiri ključna područja: cyberpunk grad, industrijsku zonu, tajni laboratorij i završno sjedište u glavnom tornju. Svaka zona donosi nove likove i izazove.
 
 #### **Izazovi i nagrade**
 - **Izazovi**:
-  - Platforming sekcije s laserskim zamkama.
-  - Zagonetke poput hakiranja terminala.
   - Borbe protiv mini-bossova i valova neprijatelja.
+  - Razne prepreke poput bodlji, lave i otrovne tekućine. 
 - **Nagrade**:
-  - Nadogradnje oružja (bolja energetska puška, jači pištolj).
   - Nova područja za istraživanje.
   - Priče o korporaciji NeonCorp i tajnama laboratorija.
 
@@ -46,7 +41,7 @@
 
 # 5. Priča i okružje 
 #### **Narativ**
-- Igrač preuzima ulogu hakera i bivšeg tehničara po imenu Kael, koji je otkrio mračnu tajnu o korporaciji NeonCorp. NeonCorp je megakorporacija koja kontrolira grad putem nadzora, privatne vojske i ilegalnih eksperimenata u skrivenom laboratoriju. Glasine govore o eksperimentima na ljudima kako bi stvorili kiborge za vojnu dominaciju. Kael ulazi u priču kada NeonCorp otme njegovu sestru, koja je slučajno svjedočila jednom od njihovih eksperimenata. Njegov cilj je infiltrirati se u laboratorij, spasiti sestru i uništiti korporaciju.
+- Igrač preuzima ulogu hakera i bivšeg tehničara po imenu Kael, koji je otkrio mračnu tajnu o korporaciji NeonCorp. NeonCorp je megakorporacija koja kontrolira grad putem nadzora, privatne vojske i ilegalnih eksperimenata u skrivenom laboratoriju. Glasine govore o eksperimentima na ljudima kako bi stvorili kiborge za vojnu dominaciju. Kael ulazi u priču kada NeonCorp otme njegovu sestru, koja je slučajno svjedočila jednom od njihovih eksperimenata. Njegov cilj je ušuljati se u laboratorij, spasiti sestru i uništiti korporaciju.
 
 #### **Postavke svijeta**
 - **Cyberpunk grad**: Kišne ulice pune neona, hologramskih reklama i patrolirajućih čuvara.
