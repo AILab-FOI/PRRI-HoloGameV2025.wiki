@@ -70,7 +70,7 @@ Stil igre je retro u cyberpunk svijetu. Dominiraju tamne nijanse plave, ljubiča
 <br>Prilikom oduzimanja života igrača, lik Kaela izgleda ovako:
 <br>
 ![image](https://github.com/user-attachments/assets/49748f1e-27be-4de2-81dc-6b7e92f21cb8)
-Kael također kroz razne razine skuplja različito oružje koje mu pomaže u savladavanju neprijatelja.
+<br>Kael također kroz razne razine skuplja različito oružje koje mu pomaže u savladavanju neprijatelja.<br>
 ![image](https://github.com/user-attachments/assets/4dc4e326-e1f2-49b4-b85f-15f966c74249)
 
 # 7. Zvuk i glazba
