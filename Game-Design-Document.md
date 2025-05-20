@@ -61,6 +61,7 @@
 4. **Mini-bossovi**: **Eksperimentalni kiborzi** koji su zapravo neuspjeli eksperimenti s raznim mutacijama.
 
 # 6. Vizuali
+## 6.1. Vizualni stil
 # 7. Zvuk i glazba
 ### **Zvučni efekti**
 Zvučni efekti (SFX) u igri izrađeni su unutar TIC-80 SFX editora, koristeći različite valne oblike poput `square`, `triangle`, `saw` i posebno `noise` za perkusivne zvukove. Dizajn efekata temelji se na stiliziranim zvukovima karakterističnim za retro-futurističke igre – poput skoka, udara, otvaranja vrata i neprijateljskih interakcija.
