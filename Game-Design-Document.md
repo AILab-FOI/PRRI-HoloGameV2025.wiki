@@ -11,32 +11,36 @@
      - Lana Ljubičić
 
 # 2. Sadržaj
-[1. O projektu](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#1-o-projektu)
-[2. Sadržaj](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#2-sadr%C5%BEaj)
-[3. Sažetak](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#3-sa%C5%BEetak)
-[4. Igranje](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#4-igranje)
-[Osnovne mehanike igre](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#osnovne-mehanike-igre)
-[Progresija igre](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#progresija-igre)
-[Izazovi i nagrade](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#izazovi-i-nagrade)
-[Sučelje i korisničko iskustvo (UI/UX)](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#su%C4%8Delje-i-korisni%C4%8Dko-iskustvo-uiux)
-[5. Priča i okružje](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#5-pri%C4%8Da-i-okru%C5%BEje)
-[Narativ](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#narativ)
-[Postavke svijeta](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#postavke-svijeta)
-[Likovi](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#likovi)
-[6. Vizuali](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#6-vizuali)
-[6.1. Vizualni stil](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#61-vizualni-stil)
-[6.2. Dizajn likova](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#62-dizajn-likova)
-[6.3. Dizajni okružja](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#63-dizajni-okru%C5%BEja)
-[7. Zvuk i glazba](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#7-zvuk-i-glazba)
-[Zvučni efekti](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#zvu%C4%8Dni-efekti)
-[Korišteni efekti:](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#kori%C5%A1teni-efekti)
-[Glazba](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#glazba)
-[8. Tehnički opis](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#8-tehni%C4%8Dki-opis)
-[9. Plan razvoja](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#9-plan-razvoja)
-[10. Marketing i monetizacija](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#10-marketing-i-monetizacija)
-[11. Dodaci](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#11-dodaci)
-[Izvori i licence](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#izvori-i-licence)
-[Rječnik](https://github.com/AILab-FOI/PRRI-HoloGameV2025/wiki/Game-Design-Document#rje%C4%8Dnik)
+## 1. O projektu  
+## 2. Sadržaj  
+## 3. Sažetak  
+## 4. Igranje  
+- Osnovne mehanike igre  
+- Progresija igre  
+- Izazovi i nagrade  
+- Sučelje i korisničko iskustvo (UI/UX)  
+
+## 5. Priča i okružje  
+- Narativ  
+- Postavke svijeta  
+- Likovi  
+
+## 6. Vizuali  
+### 6.1. Vizualni stil  
+### 6.2. Dizajn likova  
+### 6.3. Dizajni okružja  
+
+## 7. Zvuk i glazba  
+- Zvučni efekti  
+  - Korišteni efekti:  
+- Glazba  
+
+## 8. Tehnički opis  
+## 9. Plan razvoja  
+## 10. Marketing i monetizacija  
+## 11. Dodaci  
+- Izvori i licence  
+- Rječnik  
 
 # 3. Sažetak
 * Koncept igre: CyberTrace je cyberpunk Metroidvania igra dizajnirana za volumetrijski monitor koji stvara dojam holograma.
