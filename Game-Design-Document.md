@@ -44,7 +44,7 @@
 - Igrač preuzima ulogu hakera i bivšeg tehničara po imenu Kael, koji je otkrio mračnu tajnu o korporaciji NeonCorp. NeonCorp je megakorporacija koja kontrolira grad putem nadzora, privatne vojske i ilegalnih eksperimenata u skrivenom laboratoriju. Glasine govore o eksperimentima na ljudima kako bi stvorili kiborge za vojnu dominaciju. Kael ulazi u priču kada NeonCorp otme njegovu sestru, koja je slučajno svjedočila jednom od njihovih eksperimenata. Njegov cilj je ušuljati se u laboratorij, spasiti sestru i uništiti korporaciju.
 
 #### **Postavke svijeta**
-- **Cyberpunk grad**: Kišne ulice pune neona, hologramskih reklama i patrolirajućih čuvara.
+- **Cyberpunk grad**: Mračni grad osvijetljen svjetlima hotela i trgovina tjera igrača da traži karticu s kojom prolazi kroz crvena vrata i ulazi na drugu razinu 
 - **Industrijska zona**: Tvornice s opasnim strojevima, otrovnim otpadom i plutajućim platformama.
 - **Skriveni laboratorij**: Visoko osigurano područje s eksperimentalnim kiborzima.
 - **Glavni toranj**: Sjedište direktora NeonCorpa, mjesto završne borbe.
@@ -79,7 +79,7 @@ Stil igre je retro u cyberpunk svijetu. Dominiraju tamne nijanse plave, ljubiča
 ![image](https://github.com/user-attachments/assets/68a048d8-9393-44d9-a4b6-9821c78673d2)
 <br><br>
 ## 6.3. Dizajni okružja
-**Cybergrad** - mračni grad osvijetljen svjetlima hotela i trgovina tjera igrača da traži karticu s kojom prolazi kroz crvena vrata i ulazi na drugu razinu 
+**Cybergrad** - mračni grad osvijetljen svjetlima hotela i trgovina tjera igrača da traži karticu s kojom prolazi kroz crvena vrata i ulazi na drugu razinu. Prevladavaju tileovi sive i tamnoplave boje uz roze bodljikave prepreke.
 <br>
 **Industrijska zona** - do ove razine vode crvena vrata. Industrijsku zonu čine sivi motivi poput kocaka i blokova koji služe igraču kao podloga za skakanje na platforme koje mogu biti i padajuće ili da preskoči bodljikavi pod kako u potpunosti ne bi izgubio život. Kako bi prešao na idući razinu, igrač u Industrijskoj zoni treba pronaći zelenu karticu kojom otključava zelena vrata koja ga vode dalje.
 <br>
