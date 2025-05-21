@@ -23,7 +23,7 @@
 - **Borba**: Energetska puška.
 
 #### **Progresija igre**
-- **Priča**:  Igrač istražuje četiri ključna područja: cyberpunk grad, industrijsku zonu, tajni laboratorij i završno sjedište u glavnom tornju. Svaka zona donosi nove likove i izazove.
+- **Priča**:  Igrač istražuje četiri ključna područja: Cybergrad, Industrijsku zonu, Eksperimentalni laboratorij i završno sjedište u Glavnom tornju. Svaka zona donosi nove likove i izazove.
 
 #### **Izazovi i nagrade**
 - **Izazovi**:
@@ -41,10 +41,10 @@
 
 # 5. Priča i okružje 
 #### **Narativ**
-- Igrač preuzima ulogu hakera i bivšeg tehničara po imenu Kael, koji je otkrio mračnu tajnu o korporaciji NeonCorp. NeonCorp je megakorporacija koja kontrolira grad putem nadzora, privatne vojske i ilegalnih eksperimenata u skrivenom laboratoriju. Glasine govore o eksperimentima na ljudima kako bi stvorili kiborge za vojnu dominaciju. Kael ulazi u priču kada NeonCorp otme njegovu sestru, koja je slučajno svjedočila jednom od njihovih eksperimenata. Njegov cilj je ušuljati se u laboratorij, spasiti sestru i uništiti korporaciju.
+- Igrač preuzima ulogu hakera i bivšeg tehničara po imenu Kael, koji je otkrio mračnu tajnu o korporaciji NeonCorp. NeonCorp je megakorporacija koja kontrolira grad putem nadzora, privatne vojske i ilegalnih eksperimenata u skrivenom laboratoriju te je ujedno NeonCorp i ime glavnog neprijatelja. Glasine govore o eksperimentima na ljudima kako bi stvorili kiborge za vojnu dominaciju. Kael ulazi u priču kada NeonCorp otme njegovu sestru Liju, koja je slučajno svjedočila jednom od njihovih eksperimenata. Njegov cilj je ušuljati se u laboratorij, spasiti sestru i uništiti korporaciju.
 
 #### **Postavke svijeta**
-- **Cyberpunk grad**: Mračni grad osvijetljen svjetlima hotela i trgovina tjera igrača da traži karticu s kojom prolazi kroz crvena vrata i ulazi na drugu razinu 
+- **Cybergrad**: Mračni grad osvijetljen svjetlima hotela i trgovina tjera igrača da traži karticu s kojom prolazi kroz crvena vrata i ulazi na drugu razinu 
 - **Industrijska zona**: Tvornice s opasnim strojevima, otrovnim otpadom i plutajućim platformama.
 - **Eksperimanetalni laboratorij**: Visoko osigurano područje s eksperimentalnim kiborzima.
 - **Glavni toranj**: Sjedište direktora NeonCorpa, mjesto završne borbe.
@@ -53,7 +53,7 @@
 1. **Kael**: Glavni lik, haker s misijom spašavanja sestre.
 2. **Sestra Lia**: Oteta od strane NeonCorpa zbog svjedočenja njihovim eksperimentima.
 3. **Glavni neprijatelj NeonCorp**: Glavni i najteži neprijatelj koji vodi ilegalne eksperimente na ljudima.
-4. **Mini-bossovi**: **Eksperimentalni kiborzi** koji su zapravo neuspjeli eksperimenti s raznim mutacijama.
+4. **Mini-bossovi**: Eksperimentalni kiborzi koji su zapravo neuspjeli eksperimenti s raznim mutacijama.
 
 # 6. Vizuali
 ## 6.1. Vizualni stil
