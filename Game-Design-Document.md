@@ -85,7 +85,7 @@ Stil igre je retro u cyberpunk svijetu. Dominiraju tamne nijanse plave, ljubiča
 <br>
 **Eksperimentalni laboratorij** - prilikom prolaska igrača kroz zelena vrata, dolazi do zadnjeg dijela Industrijske zone gdje prolazi kroz vrata koja ga vode u vanjski svijet te iz njega ulazi u Eksperimentalni laboratorij gdje ga čeka zelena kiselina koja mu (u slučaju dodira) oduzima život. Ondje ga čekaju u laboratorijski tehničari koji su umetnuti samo izgleda radi i nemaju funkciju ubijanja igrača ili ikakvu drugu funkciju. Na kraju levela igrač kroz vrata pada u zadnji dio eksperimentalnog larboratorija gdje pronalazi karticu koja mu otključava sljedeću i finalnu razinu.
 <br>
-**Tamna jezgra** - zadnja razina u kojoj igrača čeka veliki crni neprijatelj kojeg je potrebno uništiti. Razina se sastoji od sivih blokova i raznih motiva koji su već viđeni na prethodnim razinama, ali i od poda koji je lava koja uništava igrača. Potrebno je skakati po platformama kako ne bi došlo do doticaja s lavom.
+**Glavni toranj** - zadnja razina u kojoj igrača čeka veliki crni neprijatelj kojeg je potrebno uništiti. Razina se sastoji od sivih blokova i raznih motiva koji su već viđeni na prethodnim razinama, ali i od poda koji je lava koja uništava igrača. Potrebno je skakati po platformama kako ne bi došlo do doticaja s lavom.
 
 
 # 7. Zvuk i glazba
