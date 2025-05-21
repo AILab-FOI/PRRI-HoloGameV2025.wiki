@@ -46,7 +46,7 @@
 #### **Postavke svijeta**
 - **Cyberpunk grad**: Mračni grad osvijetljen svjetlima hotela i trgovina tjera igrača da traži karticu s kojom prolazi kroz crvena vrata i ulazi na drugu razinu 
 - **Industrijska zona**: Tvornice s opasnim strojevima, otrovnim otpadom i plutajućim platformama.
-- **Skriveni laboratorij**: Visoko osigurano područje s eksperimentalnim kiborzima.
+- **Eksperimanetalni laboratorij**: Visoko osigurano područje s eksperimentalnim kiborzima.
 - **Glavni toranj**: Sjedište direktora NeonCorpa, mjesto završne borbe.
 
 #### **Likovi**
