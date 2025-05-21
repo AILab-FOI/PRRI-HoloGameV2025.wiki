@@ -11,36 +11,31 @@
      - Lana Ljubičić
 
 # 2. Sadržaj
-### 1. O projektu  
-### 2. Sadržaj  
-### 3. Sažetak  
-### 4. Igranje  
-- Osnovne mehanike igre  
-- Progresija igre  
-- Izazovi i nagrade  
-- Sučelje i korisničko iskustvo (UI/UX)  
-
-### 5. Priča i okružje  
-- Narativ  
-- Postavke svijeta  
-- Likovi  
-
-### 6. Vizuali  
-#### 6.1. Vizualni stil  
-#### 6.2. Dizajn likova  
-#### 6.3. Dizajni okružja  
-
-### 7. Zvuk i glazba  
-- Zvučni efekti  
-  - Korišteni efekti:  
-- Glazba  
-
-### 8. Tehnički opis  
-### 9. Plan razvoja  
-### 10. Marketing i monetizacija  
-### 11. Dodaci  
-- Izvori i licence  
-- Rječnik  
+1. O projektu  
+2. Sadržaj  
+3. Sažetak  
+4. Igranje  
+ • Mehanike  
+ • Progresija  
+ • Izazovi i nagrade  
+ • UI/UX  
+5. Priča i okružje  
+ • Narativ  
+ • Svijet  
+ • Likovi  
+6. Vizuali  
+ • Stil  
+ • Likovi  
+ • Okružja  
+7. Zvuk i glazba  
+ • Efekti (korišteni)  
+ • Glazba  
+8. Tehnički opis  
+9. Plan razvoja  
+10. Marketing i monetizacija  
+11. Dodaci  
+ • Izvori i licence  
+ • Rječnik  
 
 # 3. Sažetak
 * Koncept igre: CyberTrace je cyberpunk Metroidvania igra dizajnirana za volumetrijski monitor koji stvara dojam holograma.
