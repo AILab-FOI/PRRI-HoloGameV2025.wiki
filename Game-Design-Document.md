@@ -11,34 +11,34 @@
      - Lana Ljubičić
 
 # 2. Sadržaj
-## 1. O projektu  
-## 2. Sadržaj  
-## 3. Sažetak  
-## 4. Igranje  
+### 1. O projektu  
+### 2. Sadržaj  
+### 3. Sažetak  
+### 4. Igranje  
 - Osnovne mehanike igre  
 - Progresija igre  
 - Izazovi i nagrade  
 - Sučelje i korisničko iskustvo (UI/UX)  
 
-## 5. Priča i okružje  
+### 5. Priča i okružje  
 - Narativ  
 - Postavke svijeta  
 - Likovi  
 
-## 6. Vizuali  
-### 6.1. Vizualni stil  
-### 6.2. Dizajn likova  
-### 6.3. Dizajni okružja  
+### 6. Vizuali  
+#### 6.1. Vizualni stil  
+#### 6.2. Dizajn likova  
+#### 6.3. Dizajni okružja  
 
-## 7. Zvuk i glazba  
+### 7. Zvuk i glazba  
 - Zvučni efekti  
   - Korišteni efekti:  
 - Glazba  
 
-## 8. Tehnički opis  
-## 9. Plan razvoja  
-## 10. Marketing i monetizacija  
-## 11. Dodaci  
+### 8. Tehnički opis  
+### 9. Plan razvoja  
+### 10. Marketing i monetizacija  
+### 11. Dodaci  
 - Izvori i licence  
 - Rječnik  
 
